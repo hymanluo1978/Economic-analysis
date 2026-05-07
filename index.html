@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年一季度中国宏观经济与房地产市场分析报告</title>
+<style>
+  /* ===== Reset & Base ===== */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.7;
+    color: #1e293b;
+    background: #f8fafc;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  /* ===== Cover ===== */
+  .cover {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 50%, #0f172a 100%);
+    color: #fff;
+    padding: 80px 60px 60px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .cover::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle at 30% 40%, rgba(56, 189, 248, 0.08) 0%, transparent 50%),
+                radial-gradient(circle at 70% 60%, rgba(251, 191, 36, 0.06) 0%, transparent 50%);
+  }
+  .cover h1 {
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+    position: relative;
+  }
+  .cover .subtitle {
+    font-size: 18px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.75);
+    letter-spacing: 6px;
+    margin-bottom: 30px;
+    position: relative;
+  }
+  .cover .tagline {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 400;
+    color: #fbbf24;
+    border: 1px solid rgba(251, 191, 36, 0.4);
+    border-radius: 20px;
+    padding: 6px 24px;
+    letter-spacing: 2px;
+    position: relative;
+  }
+  .cover .confidential {
+    margin-top: 40px;
+    font-size: 11px;
+    color: rgba(255,255,255,0.35);
+    letter-spacing: 1px;
+    position: relative;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 20px;
+  }
+
+  /* ===== Executive Summary ===== */
+  .exec-summary {
+    background: #fff;
+    padding: 50px 60px;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  .exec-summary h2 {
+    font-size: 22px;
+    color: #0f172a;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .exec-summary h2 small {
+    font-size: 12px;
+    font-weight: 400;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .exec-summary .items {
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .exec-summary .item {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .exec-summary .item .num {
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #1e3a5f, #0f172a);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 2px;
+  }
+  .exec-summary .item .content strong {
+    display: block;
+    font-size: 15px;
+    color: #0f172a;
+    margin-bottom: 4px;
+  }
+  .exec-summary .item .content p {
+    font-size: 14px;
+    color: #475569;
+    line-height: 1.6;
+  }
+
+  /* ===== TOC ===== */
+  .toc {
+    background: #fff;
+    padding: 40px 60px;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  .toc h2 {
+    font-size: 20px;
+    color: #0f172a;
+    margin-bottom: 20px;
+    text-align: center;
+    letter-spacing: 4px;
+  }
+  .toc-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+  }
+  .toc-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    transition: all 0.2s;
+  }
+  .toc-card .num {
+    display: inline-block;
+    background: #1e3a5f;
+    color: #fff;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    line-height: 28px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  .toc-card h3 {
+    font-size: 14px;
+    color: #0f172a;
+    margin-bottom: 8px;
+  }
+  .toc-card p {
+    font-size: 12px;
+    color: #64748b;
+    line-height: 1.5;
+  }
+
+  /* ===== Section Headers ===== */
+  .section-header {
+    padding: 50px 60px 30px;
+    text-align: center;
+    position: relative;
+  }
+  .section-header.section-odd {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%);
+    color: #fff;
+  }
+  .section-header.section-even {
+    background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+    color: #fff;
+  }
+  .section-header .section-num {
+    font-size: 12px;
+    font-weight: 500;
+    color: #fbbf24;
+    letter-spacing: 4px;
+    margin-bottom: 8px;
+  }
+  .section-header h2 {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+  }
+  .section-header .en {
+    font-size: 11px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 2px;
+  }
+
+  /* ===== Content Sections ===== */
+  .content-section {
+    background: #fff;
+    padding: 40px 60px 50px;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  .content-section h3 {
+    font-size: 18px;
+    color: #0f172a;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #1e3a5f;
+  }
+  .content-section h4 {
+    font-size: 15px;
+    color: #1e3a5f;
+    margin: 20px 0 10px;
+  }
+  .content-section p {
+    font-size: 14px;
+    color: #334155;
+    line-height: 1.8;
+    margin-bottom: 12px;
+  }
+
+  /* ===== Stats Cards ===== */
+  .stats-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+    margin: 24px 0;
+  }
+  .stats-row.two-col {
+    grid-template-columns: 1fr 1fr;
+  }
+  .stat-card {
+    background: linear-gradient(135deg, #f8fafc, #f1f5f9);
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+  }
+  .stat-card .value {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e3a5f;
+    letter-spacing: -1px;
+  }
+  .stat-card .value.negative {
+    color: #dc2626;
+  }
+  .stat-card .value.positive {
+    color: #059669;
+  }
+  .stat-card .label {
+    font-size: 12px;
+    color: #64748b;
+    margin-top: 6px;
+    line-height: 1.4;
+  }
+  .stat-card .source {
+    font-size: 10px;
+    color: #94a3b8;
+    margin-top: 8px;
+  }
+
+  /* ===== Feature Grid ===== */
+  .feature-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 20px 0;
+  }
+  .feature-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 20px;
+  }
+  .feature-card .icon-label {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    color: #fff;
+    background: #1e3a5f;
+    padding: 2px 10px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+  }
+  .feature-card h4 {
+    font-size: 14px;
+    color: #0f172a;
+    margin: 0 0 8px 0;
+  }
+  .feature-card p {
+    font-size: 13px;
+    color: #475569;
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  /* ===== Callout ===== */
+  .callout {
+    background: #fffbeb;
+    border-left: 4px solid #fbbf24;
+    padding: 16px 20px;
+    margin: 20px 0;
+    border-radius: 0 6px 6px 0;
+  }
+  .callout p {
+    font-size: 13px;
+    color: #78350f;
+    margin: 0;
+    line-height: 1.6;
+  }
+  .callout.blue {
+    background: #eff6ff;
+    border-left-color: #3b82f6;
+  }
+  .callout.blue p { color: #1e40af; }
+  .callout.green {
+    background: #f0fdf4;
+    border-left-color: #22c55e;
+  }
+  .callout.green p { color: #166534; }
+  .callout.red {
+    background: #fef2f2;
+    border-left-color: #ef4444;
+  }
+  .callout.red p { color: #991b1b; }
+
+  /* ===== Numbered List ===== */
+  .num-list {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0;
+  }
+  .num-list li {
+    display: flex;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 14px;
+    color: #334155;
+    line-height: 1.6;
+  }
+  .num-list li:last-child { border-bottom: none; }
+  .num-list li .num {
+    flex-shrink: 0;
+    width: 20px;
+    color: #1e3a5f;
+    font-weight: 700;
+  }
+
+  /* ===== Bullet List ===== */
+  .bullet-list {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0;
+  }
+  .bullet-list li {
+    padding: 6px 0 6px 16px;
+    position: relative;
+    font-size: 14px;
+    color: #334155;
+    line-height: 1.6;
+  }
+  .bullet-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 14px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #1e3a5f;
+  }
+
+  /* ===== Timeline / Flow ===== */
+  .timeline {
+    display: flex;
+    gap: 0;
+    margin: 24px 0;
+    position: relative;
+  }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    top: 24px;
+    left: 40px;
+    right: 40px;
+    height: 2px;
+    background: linear-gradient(90deg, #1e3a5f, #94a3b8);
+  }
+  .timeline-item {
+    flex: 1;
+    text-align: center;
+    position: relative;
+    padding: 0 8px;
+  }
+  .timeline-item .dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #1e3a5f;
+    margin: 0 auto 12px;
+    position: relative;
+    z-index: 1;
+  }
+  .timeline-item .time {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1e3a5f;
+    margin-bottom: 6px;
+  }
+  .timeline-item .desc {
+    font-size: 12px;
+    color: #475569;
+    line-height: 1.5;
+  }
+
+  /* ===== Matrix Grid ===== */
+  .matrix-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    margin: 20px 0;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .matrix-cell {
+    padding: 16px 20px;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  .matrix-cell:nth-child(odd) {
+    border-right: 1px solid #e2e8f0;
+  }
+  .matrix-cell:nth-last-child(-n+2) {
+    border-bottom: none;
+  }
+  .matrix-cell h5 {
+    font-size: 13px;
+    color: #0f172a;
+    margin-bottom: 6px;
+  }
+  .matrix-cell p {
+    font-size: 12px;
+    color: #475569;
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  /* ===== Quote ===== */
+  .blockquote {
+    border-left: 3px solid #1e3a5f;
+    padding: 16px 20px;
+    margin: 20px 0;
+    background: #f8fafc;
+    border-radius: 0 6px 6px 0;
+    font-style: normal;
+  }
+  .blockquote p {
+    font-size: 14px;
+    color: #334155;
+    margin: 0;
+    line-height: 1.8;
+  }
+
+  /* ===== Table ===== */
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 13px;
+  }
+  table.data-table thead th {
+    background: #1e3a5f;
+    color: #fff;
+    padding: 10px 14px;
+    text-align: left;
+    font-weight: 600;
+  }
+  table.data-table tbody td {
+    padding: 10px 14px;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  table.data-table tbody tr:nth-child(even) {
+    background: #f8fafc;
+  }
+
+  /* ===== Footer ===== */
+  .footer {
+    text-align: center;
+    padding: 60px 40px;
+    background: linear-gradient(135deg, #0f172a, #1e3a5f);
+    color: #fff;
+  }
+  .footer h2 {
+    font-size: 28px;
+    font-weight: 300;
+    letter-spacing: 4px;
+    margin-bottom: 8px;
+  }
+  .footer p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+  }
+
+  /* ===== Responsive ===== */
+  @media (max-width: 768px) {
+    .cover { padding: 50px 30px; }
+    .cover h1 { font-size: 26px; }
+    .exec-summary { padding: 30px 24px; }
+    .toc { padding: 30px 24px; }
+    .toc-grid { grid-template-columns: 1fr; }
+    .content-section { padding: 30px 24px; }
+    .stats-row { grid-template-columns: 1fr; }
+    .stats-row.two-col { grid-template-columns: 1fr; }
+    .feature-grid { grid-template-columns: 1fr; }
+    .timeline { flex-direction: column; gap: 16px; }
+    .timeline::before { display: none; }
+    .section-header { padding: 40px 24px; }
+    .matrix-grid { grid-template-columns: 1fr; }
+    .matrix-cell:nth-child(odd) { border-right: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== COVER ===== -->
+<div class="cover">
+  <h1>2026年一季度<br>中国宏观经济与房地产市场分析报告</h1>
+  <div class="subtitle">筑底寻路：在弱复苏格局中洞察结构性机遇</div>
+  <div class="tagline">CONFIDENTIAL &bull; STRATEGIC INSIGHT &bull; Q1 2026</div>
+  <div class="confidential">CONFIDENTIAL &amp; PROPRIETARY &nbsp;|&nbsp; 内部资料，请勿外传</div>
+</div>
+
+<!-- ===== EXECUTIVE SUMMARY ===== -->
+<div class="exec-summary">
+  <h2>执行摘要 <small>Executive Summary</small></h2>
+  <div class="items">
+    <div class="item">
+      <div class="num">1</div>
+      <div class="content">
+        <strong>宏观经济：增长符合预期，但内生动力偏弱，内需不足成核心矛盾。</strong>
+        <p>一季度 GDP 同比增长 5.0%，展现韧性。然而，社零增速回落至 1.7%，居民消费倾向下降，企业长期投资意愿偏弱。经济增长的驱动力更多依赖政策托底，而非居民和企业自发的需求扩张，经济呈现「弱复苏」格局。</p>
+      </div>
+    </div>
+    <div class="item">
+      <div class="num">2</div>
+      <div class="content">
+        <strong>房地产市场：深度调整与筑底，关键指标全面承压，结构性分化加剧。</strong>
+        <p>开发投资、销售面积及金额、房企资金到位等关键指标均呈两位数下滑（-11.2% 至 -17.3%）。市场整体筑底，仅核心一二线城市在政策托底下率先企稳，而三四线城市持续承压，行业进入存量去化与稳健运营的新阶段。</p>
+      </div>
+    </div>
+    <div class="item">
+      <div class="num">3</div>
+      <div class="content">
+        <strong>未来展望：短期承压，中期探底，房地产角色从「增长引擎」转向「经济稳定器」。</strong>
+        <p>短期内市场降幅有望逐步收窄；中期看，行业大概率在 2026 年底至 2027 年探明底部，进入弱复苏通道。政策将以「软着陆」和「防风险」为底线，推动行业平稳转型，居住属性加速回归。</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== TABLE OF CONTENTS ===== -->
+<div class="toc">
+  <h2>目 &nbsp; 录</h2>
+  <div class="toc-grid">
+    <div class="toc-card">
+      <div class="num">01</div>
+      <h3>宏观经济形势</h3>
+      <p>韧性显现，挑战犹存<br>分析 GDP、消费、投资、金融、物价及外部环境，揭示当前经济「弱复苏」的核心特征。</p>
+    </div>
+    <div class="toc-card">
+      <div class="num">02</div>
+      <h3>房地产市场深度剖析</h3>
+      <p>筑底寻路，结构分化<br>深度解读房地产市场现状、行情特征、走势判断，并明确行业未来的核心结论与角色转变。</p>
+    </div>
+    <div class="toc-card">
+      <div class="num">03</div>
+      <h3>未来展望与战略启示</h3>
+      <p>为房企、投资者和政策制定者提供基于当前形势的战略建议与行动方向。</p>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== -->
+<!-- SECTION 01: MACRO     -->
+<!-- ===================== -->
+<div class="section-header section-odd">
+  <div class="section-num">01</div>
+  <h2>宏观经济形势：韧性显现，挑战犹存</h2>
+  <div class="en">MACROECONOMIC OUTLOOK &amp; ANALYSIS</div>
+</div>
+
+<!-- GDP / 就业 / 信贷 -->
+<div class="content-section">
+  <h3>GDP 增长 5% 展现韧性，但内生动力不足构成核心挑战</h3>
+  <p class="callout blue" style="font-size:13px;margin-top:0;"><strong>宏观经济整体态势分析</strong></p>
+
+  <div class="stats-row">
+    <div class="stat-card">
+      <div class="value positive">+5.0%</div>
+      <div class="label">一季度 GDP 同比增速</div>
+      <div class="source">增速在全球主要经济体中仍具竞争力，显示了中国经济的基本盘韧性。</div>
+    </div>
+    <div class="stat-card">
+      <div class="value" style="color:#d97706;">5.4%</div>
+      <div class="label">城镇调查失业率</div>
+      <div class="source">环比小幅上升，就业市场压力犹存，影响居民收入预期与消费活力。</div>
+    </div>
+    <div class="stat-card">
+      <div class="value negative">-12.0%</div>
+      <div class="label">一季度人民币贷款同比</div>
+      <div class="source">信贷规模显著下滑，反映供需两端疲态，居民和企业信贷意愿双收缩。</div>
+    </div>
+  </div>
+
+  <p style="font-size:12px;color:#94a3b8;text-align:right;">数据来源：Lyh 查询，2026 年第一季度数据</p>
+</div>
+
+<!-- 消费乏力 -->
+<div class="content-section">
+  <h3>消费市场增速显著回落，居民消费倾向降至 62.2%</h3>
+  <p style="font-size:13px;color:#64748b;margin-bottom:16px;">需求侧分析之一：消费乏力</p>
+
+  <div class="feature-grid">
+    <div class="feature-card">
+      <div class="icon-label">01</div>
+      <h4>收入预期谨慎</h4>
+      <p>5.4% 的城镇失业率加剧了居民对未来收入增长的担忧，导致预防性储蓄动机增强，非必需品消费被推迟。</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon-label">02</div>
+      <h4>财富效应减弱</h4>
+      <p>房地产市场持续调整，居民资产端（尤其是房产）价值缩水，负向财富效应显著抑制了消费能力和意愿。</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon-label">03</div>
+      <h4>消费信心不足</h4>
+      <p>对未来经济走势的不确定性，使得居民在大宗消费（如汽车、家电）上的决策更为保守，等待观望情绪浓厚。</p>
+    </div>
+  </div>
+
+  <div class="callout">
+    <p><strong>核心矛盾：</strong>居民不敢消费、不愿消费，提振消费信心是关键。</p>
+  </div>
+
+  <p style="font-size:12px;color:#94a3b8;text-align:right;">数据来源：Lyh 查询，示意数据仅供参考</p>
+</div>
+
+<!-- 投资观望 -->
+<div class="content-section">
+  <h3>企业长期投资意愿偏弱，固定资产投资增速放缓</h3>
+  <p style="font-size:13px;color:#64748b;margin-bottom:16px;">需求侧分析之二：投资观望</p>
+
+  <div class="blockquote">
+    <p>「市场需求前景不明与产能利用率不高，共同抑制了企业投资热情。」</p>
+  </div>
+
+  <ol class="num-list">
+    <li><span class="num">01</span> <strong>需求前景黯淡</strong> — 终端消费市场持续疲软，导致企业对扩大再生产的回报率预期显著降低，投资决策趋于保守与观望。</li>
+    <li><span class="num">02</span> <strong>产能利用率不足</strong> — 部分传统行业仍面临产能过剩压力，企业缺乏新增产能的紧迫性，更倾向于在现有产能基础上进行存量技术改造。</li>
+    <li><span class="num">03</span> <strong>风险考量加剧</strong> — 尽管信贷环境相对宽松，但企业对未来经营不确定性的担忧加剧，使得举债扩张意愿下降，更倾向于持有现金以应对风险。</li>
+  </ol>
+
+  <div class="callout red">
+    <p><strong>警示：</strong>企业投资意愿的恢复滞后于消费复苏，已形成「需求收缩 — 投资放缓」的负向循环，需政策主动干预以打破僵局。</p>
+  </div>
+
+  <p style="font-size:12px;color:#94a3b8;text-align:right;">数据来源：Lyh 查询，示意数据仅供参考 | 2026 年分析报告</p>
+</div>
+
+<!-- 金融物价 -->
+<div class="content-section">
+  <h3>信贷收缩与物价低迷并存，反映出经济通缩压力犹存</h3>
+  <p style="font-size:13px;color:#64748b;margin-bottom:16px;">金融与物价水平分析 | 2026 Q1 宏观经济洞察</p>
+
+  <div class="feature-grid">
+    <div class="feature-card">
+      <h4>物价回升缺乏内生需求支撑</h4>
+      <p>CPI 温和上涨主要受国际油价等输入性因素拉动，剔除能源和食品波动后，国内核心 CPI 依然偏低，反映内需疲软。PPI 由负转正主要受全球原材料涨价推动，而非国内需求拉动，成本端的上涨可能进一步挤压中下游制造业企业的利润空间，抑制其扩产和投资意愿。</p>
+    </div>
+    <div class="feature-card">
+      <h4>居民资产负债表收缩意愿强烈</h4>
+      <p>一季度住户贷款同比少增超 7,400 亿元，涵盖中长期住房按揭贷款和短期消费贷款。这不仅反映房地产市场「不愿买、不敢买」的观望情绪，更体现居民对未来收入和就业预期的谨慎态度。信贷需求不足与物价低迷形成相互强化的循环，构成当前经济通缩压力的主要特征。</p>
+    </div>
+  </div>
+
+  <p style="font-size:12px;color:#94a3b8;text-align:right;">数据来源：Lyh 查询 | 时间：2026 年 4 月</p>
+</div>
+
+<!-- 外部环境 -->
+<div class="content-section">
+  <h3>出口放缓叠加进口成本上升，外部环境复杂性加剧</h3>
+  <p style="font-size:13px;color:#64748b;margin-bottom:16px;">外部环境分析 | EXTERNAL ENVIRONMENT ANALYSIS</p>
+
+  <div class="stats-row two-col">
+    <div class="stat-card" style="border-left:3px solid #3b82f6;">
+      <div class="value" style="color:#3b82f6;">+2.5%</div>
+      <div class="label">3 月出口同比增速</div>
+      <div class="source">较 1-2 月大幅回落，增长动能不足</div>
+    </div>
+    <div class="stat-card" style="border-left:3px solid #dc2626;">
+      <div class="value negative">+27.8%</div>
+      <div class="label">3 月进口同比增速</div>
+      <div class="source">贸易顺差同比下降 50%，逆差风险上升</div>
+    </div>
+  </div>
+
+  <div class="feature-grid">
+    <div class="feature-card" style="border-left:3px solid #3b82f6;">
+      <div class="icon-label">出口</div>
+      <h4>增速放缓，供应链受阻</h4>
+      <p><strong>地缘政治冲击：</strong>中东局势导致霍尔木兹海峡等关键航线受阻，严重影响了依赖特定海运路线的制造业出口订单交付与履约。<br>
+      <strong>全球需求疲软：</strong>欧美等主要贸易伙伴经济体复苏乏力、通胀持续，消费需求减弱，对我国传统优势品类出口形成直接压制。<br>
+      <strong>结构性亮点：</strong>新能源车、集成电路、稀土等高端制造产品出口实现「量价齐升」，持续验证我国产业升级的成果与出口韧性。</p>
+    </div>
+    <div class="feature-card" style="border-left:3px solid #dc2626;">
+      <div class="icon-label">进口</div>
+      <h4>成本大增，输入性通胀压力</h4>
+      <p><strong>大宗商品价格驱动：</strong>全球能源、工业金属及农产品价格持续高位运行，导致资源型产品进口成本显著增加，直接侵蚀国内中下游企业利润空间。<br>
+      <strong>「量平价升」的内需假象：</strong>进口金额大幅增长并非由国内终端消费或投资需求拉动，主要由价格因素主导，需警惕输入性通胀向 CPI 传导的潜在风险。<br>
+      <strong>供应链安全储备：</strong>企业主动增加部分关键战略原材料库存与战略储备，以应对全球供应链重构的不确定性，短期内进一步推高了进口额。</p>
+    </div>
+  </div>
+
+  <p style="font-size:12px;color:#94a3b8;text-align:right;">数据来源：Lyh 查询 | 2026 年一季度宏观经济分析报告</p>
+</div>
+
+<!-- ===================== -->
+<!-- SECTION 02: REAL ESTATE -->
+<!-- ===================== -->
+<div class="section-header section-even">
+  <div class="section-num">02</div>
+  <h2>房地产市场深度剖析：筑底寻路，结构分化</h2>
+  <div class="en">DEEP ANALYSIS OF REAL ESTATE MARKET</div>
+</div>
+
+<!-- 现状概览 -->
+<div class="content-section">
+  <h3>关键指标全面承压，行业进入深度调整与筑底阶段</h3>
+  <p style="font-size:13px;color:#64748b;margin-bottom:16px;">房地产市场现状分析 | 2026 年第一季度数据概览</p>
+
+  <div class="stats-row">
+    <div class="stat-card">
+      <div class="value negative">-11.2%</div>
+      <div class="label">开发投资同比</div>
+      <div class="source">房企拿地意愿和新开工规模持续萎缩，投资信心严重不足。</div>
+    </div>
+    <div class="stat-card">
+      <div class="value negative">-10.4%</div>
+      <div class="label">商品房销售面积同比</div>
+      <div class="source">成交量持续下滑，购房者观望情绪浓厚，整体去化难度增加。</div>
+    </div>
+    <div class="stat-card">
+      <div class="value negative">-16.7%</div>
+      <div class="label">商品房销售额同比</div>
+      <div class="source">降幅显著大于面积降幅，「以价换量」策略已成主流。</div>
+    </div>
+  </div>
+
+  <div class="stats-row" style="margin-top:0;">
+    <div class="stat-card" style="grid-column: 1 / -1; border-left:3px solid #dc2626;">
+      <div class="value negative">-17.3%</div>
+      <div class="label">房企到位资金同比</div>
+      <div class="source">销售回款不畅叠加国内信贷支持力度有限，资金链持续紧绷，已成为制约行业出清与复苏的核心瓶颈。</div>
+    </div>
+  </div>
+
+  <p style="font-size:12px;color:#94a3b8;text-align:right;">数据来源：Lyh 查询，2026 年第一季度数据</p>
+</div>
+
+<!-- 行情特征一 -->
+<div class="content-section">
+  <h3>市场整体筑底，无全面回暖，仅呈现结构性点状改善</h3>
+  <p style="font-size:13px;color:#64748b;margin-bottom:16px;">房地产行情特征之一</p>
+
+  <h4>何为「点状改善」？</h4>
+  <p>所谓的「回暖」并非全局性的，而是资源高度集中后的局部表现：</p>
+  <ul class="bullet-list">
+    <li><strong>城市维度：</strong>仅限于一线及强二线高能级城市，具备人口持续流入基础。</li>
+    <li><strong>区域维度：</strong>集中在城市核心区、新兴产业高地或具备优质教育 / 医疗配套的板块。</li>
+    <li><strong>产品维度：</strong>高品质、好地段、具备稀缺性的改善型项目去化表现显著优于大盘。</li>
+  </ul>
+
+  <div class="feature-grid" style="margin-top:20px;">
+    <div class="feature-card" style="border-top:3px solid #1e3a5f;">
+      <h4>整体筑底（L 型特征）</h4>
+      <p>全国市场并未出现「V 型」快速反弹，整体呈现横盘整理、缓慢磨底的态势。</p>
+    </div>
+    <div class="feature-card" style="border-top:3px solid #3b82f6;">
+      <h4>结构性企稳</h4>
+      <p>核心一二线城市在政策组合拳支持下，供需两端边际改善，率先触底企稳。</p>
+    </div>
+    <div class="feature-card" style="border-top:3px solid #fbbf24; grid-column: 1 / -1;">
+      <h4>点状改善</h4>
+      <p>少数城市的特定优质区域及高品质标杆项目出现明显的回暖迹象。</p>
+    </div>
+  </div>
+
+  <h4>为何是「L 型」筑底？</h4>
+  <ul class="bullet-list">
+    <li><strong>信心修复周期长：</strong>居民收入预期、房价上涨预期的扭转非一日之功，市场观望情绪浓厚。</li>
+    <li><strong>库存去化压力大：</strong>全国范围内庞大的商品房及二手房存量库存，决定了市场难以快速反弹，需要较长时间去化消化。</li>
+    <li><strong>政策导向明确：</strong>当前政策核心在于「防风险」和「稳预期」，旨在推动行业良性循环，而非刺激房价快速上涨。</li>
+  </ul>
+</div>
+
+<!-- 行情特征二 -->
+<div class="content-section">
+  <h3>市场强分化加剧，城市、区域、产品间呈现冰火两重天</h3>
+  <p style="font-size:13px;color:#64748b;margin-bottom:16px;">房地产行情特征之二</p>
+
+  <div class="feature-grid">
+    <div class="feature-card" style="border-left:3px solid #f59e0b;">
+      <div class="icon-label">01</div>
+      <h4>城市冰火两重天</h4>
+      <p><strong>一线及强二线城市：</strong>得益于坚实的人口基础、产业支撑和旺盛的改善性需求，市场率先显现企稳迹象，政策优化效果显著。</p>
+      <p><strong>弱二线及三四线城市：</strong>面临人口流出、前期过度开发、库存高企等多重压力，市场持续承压，去化周期漫长，房价下行压力巨大。</p>
+    </div>
+    <div class="feature-card" style="border-left:3px solid #10b981;">
+      <div class="icon-label">02</div>
+      <h4>二手房先于新房回暖</h4>
+      <p>在核心城市，二手房因价格灵活、即买即住、所见即所得等优势，成交量率先回升，成为市场回暖的「先行指标」。新房市场则更多依赖政策刺激释放的购买力和项目自身品质的差异化竞争力，复苏节奏相对滞后。</p>
+    </div>
+    <div class="feature-card" style="border-left:3px solid #3b82f6; grid-column: 1 / -1;">
+      <div class="icon-label">03</div>
+      <h4>品质决定去化速度</h4>
+      <p><strong>高品质改善盘：</strong>好地段、好品牌、好产品的改善型新房项目去化表现显著优于大盘，甚至出现逆市热销。</p>
+      <p><strong>同质化刚需盘：</strong>地段偏远、产品无亮点、周边配套不完善的刚需盘，客户去化意愿低，仍面临巨大的去库存压力。</p>
+    </div>
+  </div>
+</div>
+
+<!-- 行情特征三 -->
+<div class="content-section">
+  <h3>行业逻辑根本性转变：从增量扩张全面转向存量运营</h3>
+  <p style="font-size:13px;color:#64748b;margin-bottom:16px;">房地产行情特征之三</p>
+
+  <p style="font-size:15px;font-weight:600;color:#1e3a5f;margin-bottom:16px;">行业逻辑转变：从「高杠杆、高周转」到「稳健运营」</p>
+
+  <div class="feature-grid">
+    <div class="feature-card">
+      <h4>告别「黄金时代」</h4>
+      <p>行业已从过去二十年的规模快速扩张期，步入以平稳发展和质量提升为核心的「白银时代」。规模不再是衡量房企成功的唯一标准，生存和发展成为首要目标。</p>
+    </div>
+    <div class="feature-card">
+      <h4>存量房主导市场</h4>
+      <p>全国二手房交易占比已接近一半，市场正式进入存量房主导阶段。盘活存量资产、提升存量价值成为新的行业增长点，城市更新、老旧小区改造等领域潜力巨大。</p>
+    </div>
+    <div class="feature-card" style="grid-column: 1 / -1;">
+      <h4>核心竞争力转变</h4>
+      <p>房企的核心竞争力从过去的「拿地 — 开发 — 销售」快周转能力，全面转向产品力、服务力、精细化运营和现金流管理能力。对房企的综合能力要求更高。</p>
+    </div>
+  </div>
+</div>
+
+<!-- 走势判断 -->
+<div class="content-section">
+  <h3>短期承压，中期探底，行业将进入温和的弱复苏通道</h3>
+  <p style="font-size:13px;color:#64748b;margin-bottom:16px;">房地产市场走势判断 | 2026-2027 展望</p>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="dot"></div>
+      <div class="time">2026 H2</div>
+      <div class="desc"><strong>短期磨底</strong><br>数据仍承压，信心待修复，政策持续托底</div>
+    </div>
+    <div class="timeline-item">
+      <div class="dot" style="background:#fbbf24;"></div>
+      <div class="time">2026 底 — 2027</div>
+      <div class="desc"><strong>温和复苏</strong><br>触底回升，需求回归，去库存为主线</div>
+    </div>
+  </div>
+
+  <div class="feature-grid" style="margin-top:24px;">
+    <div class="feature-card" style="border-top:3px solid #d97706;">
+      <h4>2026 H2 · 短期磨底</h4>
+      <p><strong>市场表现：</strong>全国销售和投资数据仍将为负，但环比降幅有望逐步收窄。市场信心实质性恢复尚需时日，整体维持弱平衡状态。</p>
+      <p><strong>区域格局：</strong>一线与强二线城市市场进一步稳固，成交筑底回升；弱二线及三四线城市继续深度「磨底」，出清速度缓慢。</p>
+      <p><strong>政策基调：</strong>持续「精准」托底，重点围绕「保交楼」、「去库存」、「优化限购限贷」三大方向发力，以稳定市场预期。</p>
+      <p><strong>行业动态：</strong>房企分化持续加剧，现金流稳健的优质房企迎来并购整合良机，高杠杆房企的债务风险仍需高度警惕。</p>
+    </div>
+    <div class="feature-card" style="border-top:3px solid #059669;">
+      <h4>2026 年底 — 2027 · 温和复苏</h4>
+      <p><strong>市场表现：</strong>行业大概率探明周期底部，随后进入一个温和、缓慢且非对称的「弱复苏通道」，行业整体规模维持在较低水平。</p>
+      <p><strong>驱动逻辑：</strong>市场核心驱动力发生根本性转变：从过去的投资投机属性，彻底转向以真实居住需求和改善性需求为主导的消费属性。</p>
+      <p><strong>价格趋势：</strong>「房价普涨」时代一去不复返。核心城市核心地段的稀缺、优质资产，具备长期的保值增值潜力。</p>
+      <p><strong>行业主线：</strong>「去库存」仍将是未来 2-3 年的行业核心主线，特别是针对弱二线及三四线城市庞大的存量房源去化。</p>
+    </div>
+  </div>
+</div>
+
+<!-- 核心结论 -->
+<div class="content-section">
+  <h3>房地产角色转变：从「增长引擎」到「经济稳定器」</h3>
+  <p style="font-size:13px;color:#64748b;margin-bottom:16px;">房地产市场核心结论分析</p>
+
+  <div class="feature-grid">
+    <div class="feature-card" style="background:linear-gradient(135deg,#f0f9ff,#e0f2fe);border-color:#bae6fd;">
+      <div class="icon-label" style="background:#0284c7;">01</div>
+      <h4 style="color:#0c4a6e;">角色转变</h4>
+      <p>房地产行业不再是中国经济增长的「主引擎」，但其体量巨大、产业链长，依然是不可或缺的「稳定器」。其核心功能已从过去拉动经济增长，转向保障民生、防范系统性金融风险。</p>
+    </div>
+    <div class="feature-card" style="background:linear-gradient(135deg,#f0fdf4,#dcfce7);border-color:#bbf7d0;">
+      <div class="icon-label" style="background:#16a34a;">02</div>
+      <h4 style="color:#14532d;">政策底线</h4>
+      <p>未来政策的核心目标是推动房地产市场「软着陆」，坚决守住不发生系统性风险的底线。政策工具箱将围绕「稳地价、稳房价、稳预期」展开，避免市场出现剧烈波动。</p>
+    </div>
+    <div class="feature-card" style="background:linear-gradient(135deg,#faf5ff,#f3e8ff);border-color:#e9d5ff;grid-column:1/-1;">
+      <div class="icon-label" style="background:#7c3aed;">03</div>
+      <h4 style="color:#3b0764;">未来图景</h4>
+      <p>未来市场将呈现「总量筑底、结构分化、城市轮动、稳健为主」的特征，居住属性回归首位。市场规模将在新的水平上寻求平衡；城市与产品分化将成常态；复苏由核心城市向外围传导；房企经营和个人投资需转向稳健策略；房子的居住属性将回归首位，投资属性将被严格抑制。</p>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== -->
+<!-- SECTION 03: OUTLOOK   -->
+<!-- ===================== -->
+<div class="section-header section-odd">
+  <div class="section-num">03</div>
+  <h2>未来展望与战略启示</h2>
+  <div class="en">OUTLOOK &amp; STRATEGIC IMPLICATIONS</div>
+</div>
+
+<!-- 房企启示 -->
+<div class="content-section">
+  <h3>对房企的启示：放弃规模幻想，聚焦产品与现金流</h3>
+  <p style="font-size:13px;color:#64748b;margin-bottom:16px;">战略启示之一 &nbsp;|&nbsp; 转型求存，聚焦品质</p>
+
+  <ol class="num-list">
+    <li><span class="num">01</span> <strong>战略收缩</strong> — 放弃规模扩张的幻想，聚焦核心城市和优势区域，优化土储结构，提升项目质量。</li>
+    <li><span class="num">02</span> <strong>产品为王</strong> — 回归产品本身，提升产品品质、设计和服务水平，满足消费者对「好房子」的真实需求。</li>
+    <li><span class="num">03</span> <strong>现金流至上</strong> — 将现金流安全置于首位，严格控制债务规模，加快销售回款，确保企业生命线。</li>
+    <li><span class="num">04</span> <strong>探索新赛道</strong> — 积极探索代建、物业、城市更新、长租公寓等存量运营业务，寻找新的利润增长点。</li>
+  </ol>
+
+  <h4 style="margin-top:24px;">房企转型战略矩阵</h4>
+  <div class="matrix-grid">
+    <div class="matrix-cell" style="background:#f8fafc;">
+      <h5 style="color:#1e3a5f;">⬥ 聚焦区</h5>
+      <p>聚焦核心城市<br>开发高品质住宅</p>
+    </div>
+    <div class="matrix-cell" style="background:#e0f2fe;">
+      <h5 style="color:#0369a1;">★ 领先区（目标）</h5>
+      <p>核心城市开发 +<br>多元化运营服务</p>
+    </div>
+    <div class="matrix-cell" style="background:#fef3c7;">
+      <h5 style="color:#92400e;">⬥ 收缩区</h5>
+      <p>剥离非核心资产<br>主动收缩战线</p>
+    </div>
+    <div class="matrix-cell" style="background:#f0fdf4;">
+      <h5 style="color:#166534;">⬥ 探索区</h5>
+      <p>探索新业务<br>轻资产运营模式</p>
+    </div>
+  </div>
+</div>
+
+<!-- 投资者启示 -->
+<div class="content-section">
+  <h3>对投资者的启示：摒弃投机思维，回归价值投资本源</h3>
+  <p style="font-size:13px;color:#64748b;margin-bottom:16px;">战略启示之二 &nbsp;|&nbsp; 摒弃投机，价值回归</p>
+
+  <ol class="num-list">
+    <li><span class="num">01</span> <strong>调整预期</strong> — 放弃房价快速上涨的幻想，将房地产投资视为一种长期的、以保值和租金收益为主的资产配置方式。</li>
+    <li><span class="num">02</span> <strong>精选标的</strong> — 投资应高度聚焦于人口持续流入、产业基础雄厚的一线和强二线城市的核心地段优质资产。</li>
+    <li><span class="num">03</span> <strong>关注存量</strong> — 二手房与城市更新项目可能带来结构性机会，需更强的专业甄别能力。</li>
+    <li><span class="num">04</span> <strong>风险控制</strong> — 避免高杠杆操作，充分评估流动性风险，确保资产的安全性和变现能力。</li>
+  </ol>
+
+  <div class="callout blue" style="margin-top:16px;">
+    <p><strong>投资筛选漏斗：</strong> 全国范围初步筛选 → 一线及强二线城市（聚焦高潜力区域） → 核心城区 / 产业新区（锁定价值高地） → <strong>具备长期保值增值潜力的优质资产</strong></p>
+  </div>
+</div>
+
+<!-- 政策启示 -->
+<div class="content-section">
+  <h3>对政策制定者的启示：短期精准施策，长期构建新发展模式</h3>
+  <p style="font-size:13px;color:#64748b;margin-bottom:16px;">战略启示之三</p>
+
+  <div class="feature-grid">
+    <div class="feature-card" style="border-top:3px solid #dc2626;">
+      <h4 style="color:#dc2626;">短期：稳定市场，防范风险 —— 治标</h4>
+      <ol class="num-list" style="margin:8px 0 0;">
+        <li><span class="num">01</span> <strong>落实「保交楼」</strong> — 继续落实专项借款，确保民生底线，维护社会稳定，防止因项目烂尾引发系统性风险。</li>
+        <li><span class="num">02</span> <strong>优化需求端政策</strong> — 因城施策优化限购、限贷政策，降低首付比例和贷款利率，释放合理的刚性和改善性住房需求。</li>
+        <li><span class="num">03</span> <strong>加大融资支持力度</strong> — 通过「三支箭」等组合拳加大对房企的融资支持，缓解短期流动性危机。</li>
+      </ol>
+    </div>
+    <div class="feature-card" style="border-top:3px solid #059669;">
+      <h4 style="color:#059669;">长期：构建新模式，稳定预期 —— 治本</h4>
+      <ol class="num-list" style="margin:8px 0 0;">
+        <li><span class="num">01</span> <strong>加快构建住房新发展模式</strong> — 完善以公租房、保障性租赁住房和共有产权房为主体的住房保障体系，实现「租购并举」。</li>
+        <li><span class="num">02</span> <strong>推进长效机制建设</strong> — 稳步推进房地产税立法，建立稳定市场预期的长效机制，引导市场回归理性。</li>
+        <li><span class="num">03</span> <strong>推动经济结构转型</strong> — 大力发展先进制造业、现代服务业等实体经济和新兴产业，降低宏观经济增长对房地产的依赖。</li>
+      </ol>
+    </div>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<div class="footer">
+  <h2>Q &amp; A</h2>
+  <p>感谢聆听 &nbsp;•&nbsp; 2026 年一季度宏观经济与房地产市场分析报告</p>
+</div>
+
+</body>
+</html>
